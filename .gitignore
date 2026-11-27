@@ -1,0 +1,22 @@
+# Environment / secrets
+.env
+*.env
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Bun
+node_modules/
+bun.lockb
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
